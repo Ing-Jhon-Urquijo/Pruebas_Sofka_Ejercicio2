@@ -1,0 +1,6 @@
+# Conclusiones
+
+- Karate permite automatizar fácilmente pruebas sobre servicios REST gracias a su sintaxis Gherkin.
+- La API de PetStore respondió adecuadamente para los escenarios básicos CRUD.
+- Se validó el correcto funcionamiento del flujo de creación, consulta, actualización y búsqueda por estatus de mascotas.
+- Karate genera reportes HTML útiles para análisis posterior.
